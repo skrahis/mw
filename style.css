@@ -21,7 +21,7 @@ header {
   background-blend-mode: darken;
   position: relative;
   z-index: 1;
-  background: rgba(0, 0, 0, 0.9) url("netflix-landing-page.png");
+  background: rgba(0, 0, 0, 0.9) url("landingpage.png");
   background-blend-mode: darken;
   background-repeat: no-repeat;
   background-size: cover;
@@ -97,7 +97,7 @@ main {
 .landing-page {
   width: 100vw;
   height: 35rem;
-  background: rgba(0, 0, 0, 0.7) url("/landingpage.png");
+  background: rgba(0, 0, 0, 0.7) url("landingpage.png");
   background-blend-mode: darken;
   background-repeat: no-repeat;
   background-size: cover;
@@ -116,7 +116,7 @@ main {
   height: 5rem;
   position: relative;
   top: 10rem;
-  background: rgba(0, 0, 0, 0.7) url("/landingpage.png");
+  background: rgba(0, 0, 0, 0.7) url("landingpage.png");
   background-blend-mode: darken;
   background-repeat: no-repeat;
   background-size: cover;
@@ -837,3 +837,4 @@ footer {
   position: relative;
   right: 2rem;
 }
+
